@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-003531-77A4-PrefixReversalTriangularNonGeneration",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For every triple of lengths in the stated range, the conjecture asserts both implications.\n\n1. If $m+k<n$, then $\\langle r_n,r_m,r_k\\rangle < \\operatorname{Sym}_n$.\n2. If $n$ is odd and $m+k<n-1$, then $\\langle r_n,r_m,r_k\\rangle < \\operatorname{Sym}_n$.",
+          "title": "Triangular non-generation for three prefix reversals (Conjecture Four)",
+          "value": "The conjecture proposes a length bound that rules out generation by three prefix reversals. The counterexample from Theorem One shows that the asserted bound fails at odd degree when the two shorter lengths sum to one less than the degree."
+        },
+        "zh": {
+          "statement": "对给定范围内的每个长度三元组，原猜想断言以下两条蕴含均成立。\n\n1. 若 $m+k<n$，则 $\\langle r_n,r_m,r_k\\rangle < \\operatorname{Sym}_n$。\n2. 若 $n$ 为奇数且 $m+k<n-1$，则 $\\langle r_n,r_m,r_k\\rangle < \\operatorname{Sym}_n$。",
+          "title": "三个前缀反转的三角形非生成区域（猜想四）",
+          "value": "作者猜想可用前缀长度之和排除某些生成三元组。同文定理一给出的反例说明，在奇数度下，当两个较短的长度之和恰比度数小一时，第一条长度条件仍可容许生成整个对称群。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Saúl A. Blanco",
+          "Mikhail P. Golubyatnikov",
+          "Elena V. Konstantinova",
+          "Natalia V. Maslova",
+          "Luka A. Nikiforov"
+        ],
+        "locator": "Page Seventeen, Section Four, subsection One, Conjecture Four. The prefix reversals are defined on Page Two, Section One, Equation One.",
+        "path": "README.md",
+        "prior_credit": "The five authors posed Conjecture Four and proved Theorem One in the same paper. At degree seven, the theorem gives generation by the prefix reversals of lengths seven, four, and two. The shorter lengths sum to six, refuting the first implication of Conjecture Four.",
+        "revision": "9445197fb524c83dc201606532e40baa6dd442fb",
+        "sha256": "140d6fba9bd3b69dec14df89da46a7f03743de0bb8c76f153a2b40f78f841a17"
+      },
+      "state": "preparing",
+      "target_digest": "062ada4cb611cf6e386c05c766165deb4d4feaa42da3bf3916d4c9f40ea56dcd"
+    }
+  }
 }
